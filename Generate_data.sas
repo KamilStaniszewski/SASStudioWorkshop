@@ -47,3 +47,26 @@ proc sql;
     select * from sasora.new_grocery;
 quit;
 title;
+
+proc sql;
+create table algebra_H as
+select *
+     from sashelp.class
+     where age between 13 and 14 and length(name) < 7;
+create table cross_country as
+select *
+     from sashelp.class
+     where height > 64;
+create table art as
+select *
+     from sashelp.class
+     where length(name) < 5 or height < 60;
+create table calculus_H as
+select *
+     from sashelp.class
+     where age > 14;
+create table zoology as
+select *
+     from sashelp.class
+     where sex = "F" and age between 13 and 15 or sex = "M" and weight    between 95 and 115;
+quit;
