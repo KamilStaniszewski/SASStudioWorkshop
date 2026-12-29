@@ -1,0 +1,3 @@
+CUSTOMERID,TITLE,FIRSTNAME,MIDDLENAME,LASTNAME,EMAILADDRESS,PHONE,INACTIVE,NOTES,MODIFIEDDATE
+1,'Mrs.','Betty','Anne','Ericson','b.languine@email.com','919-555-5029',0,   'name correction',2023-05-12 9:22:17
+5,NULL,'Anita',NULL,'Yee','anita.yee@email.com','919-555-0000',0,NULL,   2023-05-12 9:22:17

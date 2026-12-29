@@ -1,0 +1,5 @@
+CUSTOMERID,TITLE,FIRSTNAME,MIDDLENAME,LASTNAME,EMAILADDRESS,PHONE,INACTIVE,NOTES,MODIFIEDDATE
+1,'Ms.','Betsy','Anne','Languine','b.languine@email.com','919-555-5029',0,NULL,2023-02-06    11:34:15
+2,'Mr','John',NULL,'Jones','john.j.jones@email.com','919-555-5034',0,'market campaign',   2023-02-06 11:34:15
+3,NULL,'Nancy',NULL,'Smith','nancy.smith@email.com','919-555-4090',0,NULL,2023-02-06 11:34:15
+4,'Dr.','Susan',NULL,'Smith','susan.smith@email.com','919-555-4091',0,'market campaign',   2023-02-06 11:34:15
